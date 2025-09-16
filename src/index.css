@@ -1,0 +1,28 @@
+
+:root { --card-radius: 12px; }
+
+/* Use explicit CSS properties instead of @apply */
+html, body, #root { height: 100%; }
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background-color: #ffffff;
+  color: #0f172a; /* text-slate-800 */
+  margin: 0;
+}
+
+/* small helpers */
+.card {
+  border-radius: var(--card-radius);
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(28,36,48,0.06);
+  border: 1px solid transparent;
+  /* Add padding in components or here if you prefer */
+}
+
+.sidebar-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+  background-color: #ff6b1a;
+}
